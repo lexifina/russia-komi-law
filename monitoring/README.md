@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Komi Republic only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-29 05:32 UTC, Komi Republic: Official Internet Portal of Legal Information (region11): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-11-30 05:32 UTC, Komi Republic: Official Internet Portal of Legal Information (region11): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Komi Republic: Official Internet Portal of Legal Information (region11)](http://publication.pravo.gov.ru/documents/block/region11) | `zakony-<year>/` | daily | 2026-11-29 05:32 UTC | no change | watched |
+| [Komi Republic: Official Internet Portal of Legal Information (region11)](http://publication.pravo.gov.ru/documents/block/region11) | `zakony-<year>/` | daily | 2026-11-30 05:32 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-30 05:31](checks/2026-11.md#ru-pravo-komi-20261130t053133z) | pravo-komi | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-29 05:32](checks/2026-11.md#ru-pravo-komi-20261129t053204z) | pravo-komi | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:38](checks/2026-11.md#ru-pravo-komi-20261128t053831z) | pravo-komi | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-27 05:29](checks/2026-11.md#ru-pravo-komi-20261127t052943z) | pravo-komi | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
