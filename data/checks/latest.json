@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T06:31:19Z",
+ "generated": "2026-12-02T06:15:18Z",
  "latest": {
   "pravo-komi|russia/komi/acts": {
    "attempt": 1,
@@ -12,26 +12,40 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1310,
+    "checked": 1319,
     "current": 1310,
     "gone": 0,
     "held": 1310,
     "newest_in_repo": "2026-11-05",
-    "pending": 0,
+    "pending": 9,
     "repo": 1310,
-    "source_in_scope": 1310
+    "source_in_scope": 1319
    },
-   "check_id": "ru-pravo-komi-20261201T053729Z",
-   "commits": null,
+   "check_id": "ru-pravo-komi-20261202T053533Z",
+   "commits": {
+    "count": 2,
+    "from": "66c565b8aecec17220609d92bdef76f9b6e11d3a",
+    "to": "0bd4105265a6274ccedc7f198b55a8de948bad22"
+   },
    "corpus": "russia/komi/acts",
    "error": null,
-   "finished": "2026-12-01T05:38:03Z",
+   "finished": "2026-12-02T05:36:19Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region11: 1310 law-type documents listed (every page read); 1310 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region11: 1319 law-type documents listed (every page read); 1310 held here; 9 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "1100202612010003",
+     "1100202612010004",
+     "1100202612010005",
+     "1100202612010006",
+     "1100202612010007",
+     "1100202612010008",
+     "1100202612010009",
+     "1100202612010010",
+     "1100202612010011"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +53,36 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "1100202612010003",
+     "1100202612010004",
+     "1100202612010005",
+     "1100202612010006",
+     "1100202612010007",
+     "1100202612010008",
+     "1100202612010009",
+     "1100202612010010",
+     "1100202612010011"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1310 law-type documents in block region11; newest published 2026-11-05",
+   "snapshot": "1319 law-type documents in block region11; newest published 2026-12-01",
    "source": "pravo-komi",
-   "started": "2026-12-01T05:37:29Z",
+   "started": "2026-12-02T05:35:33Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261202-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +91,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 185,
+    "versions_checked": 186,
     "versions_differ": 0
    }
   }
