@@ -1,6 +1,6 @@
 # Komi Republic: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 15 versions, from 2026-02-25 (latest in force: 2026-12-01) · <http://publication.pravo.gov.ru/documents/block/region11>
+Законы 2026 · 16 versions, from 2026-02-25 (latest in force: 2026-12-02) · <http://publication.pravo.gov.ru/documents/block/region11>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -92,3 +92,4 @@
 | Закон № 9-РЗ | [9-rz.md](9-rz.md) | 1 | 2026-03-04 |
 | Закон № 90-РЗ | [90-rz.md](90-rz.md) | 1 | 2026-12-01 |
 | Закон № 91-РЗ | [91-rz.md](91-rz.md) | 1 | 2026-12-01 |
+| Закон № 92-РЗ | [92-rz.md](92-rz.md) | 1 | 2026-12-02 |
