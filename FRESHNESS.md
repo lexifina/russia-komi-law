@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Komi Republic: Official Internet Portal of Legal Information (region11) · `russia/komi/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-06 05:44 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-07 05:40 UTC**.
 - Acts held here: 1 320; current at the source: 1 320; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
