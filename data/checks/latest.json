@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T06:18:01Z",
+ "generated": "2026-12-08T06:18:26Z",
  "latest": {
   "pravo-komi|russia/komi/acts": {
    "attempt": 1,
@@ -12,26 +12,32 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1320,
+    "checked": 1321,
     "current": 1320,
     "gone": 0,
     "held": 1320,
     "newest_in_repo": "2026-12-02",
-    "pending": 0,
+    "pending": 1,
     "repo": 1320,
-    "source_in_scope": 1320
+    "source_in_scope": 1321
    },
-   "check_id": "ru-pravo-komi-20261207T053945Z",
-   "commits": null,
+   "check_id": "ru-pravo-komi-20261208T053925Z",
+   "commits": {
+    "count": 2,
+    "from": "342766a108a83085302efe4c6f7fe26a1fe05c78",
+    "to": "42024579cdd74816ea97709a3d293cca8e844f53"
+   },
    "corpus": "russia/komi/acts",
    "error": null,
-   "finished": "2026-12-07T05:40:22Z",
+   "finished": "2026-12-08T05:40:11Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region11: 1320 law-type documents listed (every page read); 1320 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region11: 1321 law-type documents listed (every page read); 1320 held here; 1 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "1100202612070013"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +45,28 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "1100202612070013"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1320 law-type documents in block region11; newest published 2026-12-02",
+   "snapshot": "1321 law-type documents in block region11; newest published 2026-12-07",
    "source": "pravo-komi",
-   "started": "2026-12-07T05:39:45Z",
+   "started": "2026-12-08T05:39:25Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261208-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +75,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 187,
+    "versions_checked": 188,
     "versions_differ": 0
    }
   }
