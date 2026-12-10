@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:10:11Z",
+ "generated": "2026-12-10T01:05:59Z",
  "latest": {
   "pravo-komi|russia/komi/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1321,
     "source_in_scope": 1321
    },
-   "check_id": "ru-pravo-komi-20261209T152934Z",
+   "check_id": "ru-pravo-komi-20261210T002151Z",
    "commits": null,
    "corpus": "russia/komi/acts",
    "error": null,
-   "finished": "2026-12-09T15:30:07Z",
+   "finished": "2026-12-10T00:22:27Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region11: 1321 law-type documents listed (every page read); 1321 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1321 law-type documents in block region11; newest published 2026-12-07",
    "source": "pravo-komi",
-   "started": "2026-12-09T15:29:34Z",
+   "started": "2026-12-10T00:21:51Z",
    "unexplained": 0,
    "update": {
     "parts": []
